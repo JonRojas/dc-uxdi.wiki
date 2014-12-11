@@ -1,1 +1,1 @@
-Give Pixate a try for mobile interaction prototypes.
+Give [Pixate](http://www.pixate.com/) a try for mobile interaction prototypes.
