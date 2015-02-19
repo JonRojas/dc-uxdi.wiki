@@ -27,11 +27,13 @@ Creative Workshop: 80 Challenges to Sharpen Your Design Skills http://amzn.to/1K
 
 Design Thinking: Integrating Innovation, Customer Experience, and Brand Value http://amzn.to/1KGATJW
 
-Designing_for_Behavior_Change http://amzn.to/1KGyZsB
+Designing for Behavior Change http://amzn.to/1KGyZsB
 
-Designing_Interfaces_Second_Edition http://amzn.to/1KGz6EN
+Designing Interfaces Second Edition http://amzn.to/1KGz6EN
 
-Designing_Multi_Device_Experiences http://amzn.to/1KGz93t
+Designing Multi Device Experiences http://amzn.to/1KGz93t
+
+Designing for Emerging Technologies: UX for Genomics, Robotics, and the Internet of Things http://amzn.to/1ALqZEP
 
 Gamestorming http://amzn.to/1KGzcfq
 
