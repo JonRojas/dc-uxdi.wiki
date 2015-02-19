@@ -37,13 +37,13 @@ Designing for Emerging Technologies: UX for Genomics, Robotics, and the Internet
 
 Gamestorming http://amzn.to/1KGzcfq
 
-Information_Architecture_for_the_World_Wide_Web_Third_Edition http://amzn.to/1KGzfbj
+Information Architecture for the World Wide Web Third Edition http://amzn.to/1KGzfbj
 
 Mobile Design Pattern Gallery: UI Patterns for Smartphone Apps http://amzn.to/1KGzt1U
 
 Observing the User Experience: A Practitioner's Guide to User Research http://amzn.to/1KGAKGk
 
-Sketching_User_Experiences___Getting_the_Design_Right_and_the_Right_Design__Interactive_Technologies_
+Sketching User Experiences – Getting the Design Right and the Right Design Interactive Technologies 
  http://amzn.to/1KGzz9X
 
 101 Design Methods: A Structured Approach for Driving Innovation in Your Organization http://amzn.to/1ygnfqv
