@@ -6,7 +6,9 @@ _Cheers._
 
 ### Pre-Work
 Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability http://amzn.to/1KGAmYi
+
 The Elements of User Experience: User-Centered Design for the Web and Beyond (2nd Edition) http://amzn.to/1KGzQtB
+
 About Face: The Essentials of Interaction Design http://amzn.to/1KGzYco 
 
 ### Early-on
