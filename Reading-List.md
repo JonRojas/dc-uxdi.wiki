@@ -48,3 +48,8 @@ Sketching User Experiences – Getting the Design Right and the Right Design Int
  http://amzn.to/1KGzz9X
 
 101 Design Methods: A Structured Approach for Driving Innovation in Your Organization http://amzn.to/1ygnfqv
+
+
+
+Even more lists:
+http://bit.ly/1QDLEif
